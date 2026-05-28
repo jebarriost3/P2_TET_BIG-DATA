@@ -1,16 +1,12 @@
 # Proyecto 2 Big Data - Analitica de emisiones, energia y economia
-
-Caso de estudio para ST0263: construccion de un datalake en AWS para analizar emisiones de CO2, consumo energetico, poblacion y PIB por pais.
-
 ## Caso de estudio
-
 Una organizacion de analitica ambiental quiere priorizar paises donde las emisiones, la intensidad de carbono y el crecimiento economico muestran riesgos o oportunidades de politica publica. El proyecto integra datos publicos de Our World in Data y World Bank, simula tres tipos de fuentes, ingesta todo a S3, transforma raw a trusted con Glue/Spark, cataloga tablas y responde preguntas con SQL, PySpark y visualizacion.
 
 ## Preguntas de negocio
 
-1. Que paises tuvieron las mayores emisiones totales de CO2 en el ultimo anio disponible?
+1. Que paises tuvieron las mayores emisiones totales de CO2 en el ultimo año disponible?
 2. Que paises tienen mayor CO2 per capita y como cambia frente a su poblacion?
-3. Cuales paises de America Latina aumentaron o redujeron mas sus emisiones en los ultimos 10 anios?
+3. Cuales paises de America Latina aumentaron o redujeron mas sus emisiones en los ultimos 10 años?
 4. Existe relacion entre PIB per capita y CO2 per capita?
 5. Que paises tienen mayor intensidad de carbono por unidad de energia consumida?
 6. Que regiones concentran mayor participacion de emisiones globales?
