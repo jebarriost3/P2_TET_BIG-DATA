@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/
+docs/rendered_document_base/
+*.parquet
+*.csv
+*.xlsx
+.streamlit/secrets.toml
